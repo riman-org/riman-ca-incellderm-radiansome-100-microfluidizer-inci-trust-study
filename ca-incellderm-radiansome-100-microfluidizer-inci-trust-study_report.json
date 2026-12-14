@@ -862,5 +862,9 @@
       ],
       "conclusion": "La crème Radiansome 100 Microfluidizer d'INCELLDERM démontre un potentiel solide sur le marché canadien, porté principalement par la confiance exceptionnelle des consommateurs dans la transparence réglementaire et l'exactitude de l'INCI décroissant (95 % Top-2-Box). Alors que les professionnels B2B et les démographies aisées et très instruites affichent un fort soutien, l'adoption par le grand public fait face à des obstacles liés à la sensibilité au prix et à la complexité perçue de la liste d'ingrédients. Le succès stratégique dépend de la traduction des brevets techniques 'Microfluidizer' en avantages tangibles pour le consommateur — spécifiquement, une réparation supérieure de la barrière et une absorption efficace — et de la curation active de preuves sociales locales pour surmonter l'obstacle du 'Manque d'Avis Locaux'. En positionnant le produit comme une solution validée scientifiquement et étiquetée avec transparence pour les hivers rudes canadiens, RIMAN Skincare peut consolider sa position sur ce marché à forte conformité."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
